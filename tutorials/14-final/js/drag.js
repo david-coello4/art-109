@@ -108,8 +108,6 @@ function mousePressed() {
 
   function openWindow() {
     window.open(
-      "../14-final/draw.html",
-      "popupWindow",
-      "width=500,height=500,left=1000,top=200"
+      "../14-final/draw.html", "popupWindow", "width=500,height=500,left=1000,top=200"
     );
   }
