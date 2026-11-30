@@ -43,8 +43,8 @@ async function setup() {
     h = 100;
 
 
-    button = createButton("Open Window");
-    button.position(20, 20);
+    button = createButton("drawing pad");
+    button.position(50, 50);
 
     button.mousePressed(openWindow);
     
