@@ -1,0 +1,36 @@
+/* ~~~~~~~~~~~~~~~ color palette ~~~~~~~~~~~~~~~ */
+
+:root {
+    --bg-color-1: #c3c3c3;
+    --bg-color-2: #ecd7e7;
+    --font: #000081;
+    --accent-1: #ffffff;
+    --accent-2: #8c8cc0;
+    --dark: #777777;
+}
+
+/* ~~~~~~~~~~~~~~~ main ~~~~~~~~~~~~~~~ */
+
+.item1 {
+    max-width: 50%;
+    display: block;
+    text-decoration: none;
+    font-size: 1.05rem;
+    line-height: 1.75rem;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--accent-1);
+  }
+
+.item2 {
+   position: relative;
+   top: 0.25rem;
+   left: 86rem;
+    max-width: 0%;
+    display: block;
+    text-decoration: none;
+    font-size: 1.5rem;
+    line-height: 1.75rem;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--accent-1);
+    
+  }
